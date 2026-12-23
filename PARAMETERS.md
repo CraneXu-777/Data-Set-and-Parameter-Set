@@ -95,7 +95,7 @@
 | `pSwap` / `pRent` / `pExch` / remaining (TS, SA) | Selection probabilities for swap / relocate / similar-swap / intra-route 2-opt reversal | 0.50 / 0.10 / 0.15 / 0.25 |
 | `saIter` (SA) | Number of temperature levels for SA | 500 |
 | `saLen` (SA) | Markov chain length per temperature level | 20 |
-| `saT0rel` (SA) | Initial relative temperature ratio for SA | 0.05 (at each temperature level, $T = \tau f(X^*)$ with $\tau_0 = 0.05$, so initially $T_0 = 0.05 f(X_0)$) |
+| `saT0rel` (SA) | Initial relative temperature ratio for SA | 0.05 (at each temperature level, $`T = \tau f(X^*)`$ with $`\tau_0 = 0.05`$, so initially $`T_0 = 0.05 f(X_0)`$) |
 | `saCool` (SA) | Cooling factor per temperature level for SA | 0.99 |
 | Gurobi time limit | Maximum runtime per instance for Gurobi 13.0.2 | 3,600 s |
 | `NRUNS` | Number of independent runs per instance | 20 |
